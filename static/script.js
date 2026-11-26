@@ -21,26 +21,26 @@ function buscapokemon() {
                 tela.innerHTML += '<p> Não possui segunda tipagem. </p>';
             };
 
-
-            tela.innerHTML +=
+            var tela2 = document.getElementById("tela2");
+            tela2.innerHTML =
                 '<p> habilidade 1: ' + data.abilities['0'].ability.name + '</p>'
 
             if (data.abilities[1]) {
-                tela.innerHTML += '<p> Habilidade 2: ' + data.abilities[1].ability.name + '</p>';
+                tela2.innerHTML += '<p> Habilidade 2: ' + data.abilities[1].ability.name + '</p>';
             } else {
-                tela.innerHTML += '<p> Não possui segunda habilidade.</p>';
+                tela2.innerHTML += '<p> Não possui segunda habilidade.</p>';
             };
 
             if (data.abilities[2]) {
-                tela.innerHTML += '<p> Habilidade 3: ' + data.abilities[2].ability.name + '</p>';
+                tela2.innerHTML += '<p> Habilidade 3: ' + data.abilities[2].ability.name + '</p>';
             } else {
-                tela.innerHTML += '<p> Não possui terceira habilidade.</p>';
+                tela2.innerHTML += '<p> Não possui terceira habilidade.</p>';
             };
 
 
-            tela.innerHTML += 
+            tela3.innerHTML =
                 '<p> altura: ' + data.height / 10 + 'm</p>'
-                + '<p> Peso: ' + data.weight / 10 + 'kg </p>' 
+                + '<p> Peso: ' + data.weight / 10 + 'kg </p>'
                 + '<br>'
                 + '<p> atributo hp: ' + data.stats['0'].base_stat + ' </p>'
                 + '<p> atributo ataque: ' + data.stats['1'].base_stat + ' </p>'
